@@ -1,0 +1,7 @@
+NNI(variable=topology,num_tried_current=765195,num_tried_total=832938,num_accepted_current=165567,num_accepted_total=180930,tuning_value=nan)
+SubtreePruneRegraft(variable=topology,num_tried_current=191153,num_tried_total=208360,num_accepted_current=2433,num_accepted_total=2713,tuning_value=nan)
+Scaling(variable=tree_length,num_tried_current=13571,num_tried_total=14817,num_accepted_current=6305,num_accepted_total=6814,tuning_value=0.731427)
+BetaSimplex(variable=rel_br_lengths,num_tried_current=510713,num_tried_total=555285,num_accepted_current=228346,num_accepted_total=248619,tuning_value=0.911505)
+DirichletSimplex(variable=rel_br_lengths,num_tried_current=76686,num_tried_total=83420,num_accepted_current=5384,num_accepted_total=5614,tuning_value=7.42137)
+Scaling(variable=rate_log_sd,num_tried_current=20284,num_tried_total=22052,num_accepted_current=9083,num_accepted_total=9700,tuning_value=0.459525)
+Scaling(variable=rate_loss,num_tried_current=13598,num_tried_total=14728,num_accepted_current=5914,num_accepted_total=6381,tuning_value=0.799607)
